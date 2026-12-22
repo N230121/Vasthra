@@ -1,0 +1,11 @@
+.videos{
+    height: auto;
+    width: 20em;
+}
+#works{
+    border: 1px solid black;
+    display: inline-block;
+}
+#works h1{
+    text-align: center;
+}
